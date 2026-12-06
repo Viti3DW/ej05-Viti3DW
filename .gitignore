@@ -1,0 +1,17 @@
+# Ficheros temporales de Office y del sistema
+~$*
+*.tmp
+.~lock.*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+
+# Secretos (no debe haber ninguno, pero por si acaso)
+.env
+.env.*
+*.pem
+*.key
