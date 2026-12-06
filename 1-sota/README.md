@@ -12,7 +12,7 @@
 
 ## Conclusión del bloque
 
-_Cuatro o cinco líneas._
+El sector de las franquicias de alimentación y restauración en España mueve miles de millones de euros y sigue creciendo, pero presenta una fuerte competencia y márgenes ajustados. Los casos analizados muestran que triunfan los formatos compactos de proximidad y compra diaria respaldados por buena logística y soporte al franquiciado. Por el contrario, los fracasos suelen venir de crecer rápido sin asegurar la rentabilidad de cada local o de no encajar en los hábitos locales.
 
 ## Diagrama
 
@@ -20,9 +20,13 @@ _Cuatro o cinco líneas._
 
 ```mermaid
 mindmap
-  root((Éxito y fracaso))
+  root((Éxito y fracaso P0))
     Factores de éxito
-      Factor 1
+      Proximidad y rotación diaria
+      Soporte y logística al franquiciado
+      Operativa estandarizada
     Causas de fracaso
-      Causa 1
+      Expansión sin rentabilidad unitaria
+      Saturación y presión de costes
+      Falta de encaje local
 ```
